@@ -1,0 +1,22 @@
+{
+  "title": "Generalized JEPA (G-JEPA)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "creators": [
+    {
+      "name": "Dou, Wenhao"
+    }
+  ],
+  "description": "<p>Generalized JEPA (G-JEPA) uses a shared task to define what each modality should retain and what a cross-modal predictor should recover. The predictor targets the class of embeddings that support the same task decision as the target observation. This lets different modalities retain their own evidence and degrees of confidence.</p><p>The report defines four learning criteria, derives bounds on task information under decision agreement, and distinguishes the risk of cross-modal disagreement from the risk of error against ground truth. It extends the formulation to more than two modalities and recovers classical JEPA as a special case.</p>",
+  "keywords": [
+    "Joint-Embedding Predictive Architecture",
+    "G-JEPA",
+    "multimodal representation learning",
+    "cross-modal prediction",
+    "task sufficiency",
+    "predictive uncertainty"
+  ],
+  "access_right": "open",
+  "license": "other-closed",
+  "notes": "Technical report, version 1.0.0. Copyright © 2026 Wenhao Dou. All rights reserved. The custom terms are in the LICENSE file."
+}

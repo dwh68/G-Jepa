@@ -13,3 +13,5 @@ The theory covers pairs such as audio and video or images and point clouds, and 
 ## Citation
 
 Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.0.0). Technical report. [GitHub](https://github.com/dwh68/G-Jepa).
+
+© 2026 Wenhao Dou. [All rights reserved](LICENSE).

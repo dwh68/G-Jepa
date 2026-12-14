@@ -6,6 +6,7 @@ authors:
     given-names: Wenhao
 version: "1.0.0"
 date-released: "2026-12-14"
+license-url: "https://github.com/dwh68/G-Jepa/blob/main/LICENSE"
 url: "https://github.com/dwh68/G-Jepa"
 preferred-citation:
   type: report
@@ -16,4 +17,5 @@ preferred-citation:
   year: 2026
   date-published: "2026-12-14"
   version: "1.0.0"
+  license-url: "https://github.com/dwh68/G-Jepa/blob/main/LICENSE"
   url: "https://github.com/dwh68/G-Jepa"
