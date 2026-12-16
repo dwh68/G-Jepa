@@ -2,7 +2,7 @@
 
 **[Wenhao Dou](https://github.com/dwh68)** · Technical report · Version 1.1.1 · 16 December 2026
 
-**[Read the full report (PDF)](G-JEPA.pdf)** · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25198542)
+**[Read the full report (PDF)](G-JEPA.pdf)** · [Zenodo DOI 10.5281/zenodo.25297930](https://doi.org/10.5281/zenodo.25297930) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25198542)
 
 A microphone picks up applause while a camera sees only a few hands moving. How well can we predict the camera’s decision from the sound alone? How much of the disagreement comes from the observations, and how much from the predictor?
 
@@ -26,7 +26,7 @@ The report derives this quantity in Section 5, gives two ways to estimate it in 
 
 ## Citation
 
-Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.1.1) [Technical report]. [GitHub](https://github.com/dwh68/G-Jepa/releases/tag/v1.1.1).
+Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.1.1) [Technical report]. Zenodo. [DOI 10.5281/zenodo.25297930](https://doi.org/10.5281/zenodo.25297930)
 
 [Previous version 1.1.0](https://doi.org/10.5281/zenodo.25295119) · [Version 1.0.0](https://doi.org/10.5281/zenodo.25198543)
 
