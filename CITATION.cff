@@ -4,9 +4,8 @@ title: "Generalized JEPA (G-JEPA)"
 authors:
   - family-names: Dou
     given-names: Wenhao
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-16"
-doi: "10.5281/zenodo.25295119"
 license-url: "https://github.com/dwh68/G-Jepa/blob/main/LICENSE"
 url: "https://github.com/dwh68/G-Jepa"
 preferred-citation:
@@ -17,9 +16,6 @@ preferred-citation:
       given-names: Wenhao
   year: 2026
   date-published: "2026-12-16"
-  version: "1.1.0"
-  publisher:
-    name: Zenodo
-  doi: "10.5281/zenodo.25295119"
+  version: "1.1.1"
   license-url: "https://github.com/dwh68/G-Jepa/blob/main/LICENSE"
-  url: "https://doi.org/10.5281/zenodo.25295119"
+  url: "https://github.com/dwh68/G-Jepa"
