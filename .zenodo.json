@@ -7,16 +7,18 @@
       "name": "Dou, Wenhao"
     }
   ],
-  "description": "<p>Generalized JEPA (G-JEPA) uses a shared task to define what each modality should retain and what a cross-modal predictor should recover. The predictor updates the representation of the observed context and predicts embeddings for target objects. The model compares decisions from a shared readout for each matched object. At inference the downstream task receives the target prediction, whether the context is updated or left unchanged.</p><p>Version 1.1.1 clarifies object correspondence and separates the contributions of encoding, target prediction and the probability readout to classification loss. Predictive uncertainty remains the minimum conditional risk of predicting the target decision given the original context observation. The report gives two ways to estimate that quantity and recovers classical JEPA as a special case.</p>",
+  "description": "<p>Generalized JEPA (G-JEPA) aims to learn a multimodal latent space in which each modality attains the best task performance possible from its own observations and a cross-modal predictor maximizes agreement with the target on the same task. A shared readout maps predicted and directly encoded target embeddings to decisions for the same object. When the two modalities have different minimum task risks, individually optimal decisions must disagree on some objects.</p><p>Version 1.2.0 defines task uncertainty on each branch as the current model’s expected task loss against ground truth conditional on its observation. The learning problem limits task information loss and task risk while balancing paired disagreement against the additional target information used by the predictor. The report derives conditions that exclude constant decisions and bounds single-modality inference risk with and without matching decision distributions. Binary and Gaussian examples show how the choice of inference rule affects task performance.</p>",
   "keywords": [
     "Joint-Embedding Predictive Architecture",
     "G-JEPA",
     "multimodal representation learning",
     "cross-modal prediction",
     "task sufficiency",
-    "predictive uncertainty"
+    "conditional task risk",
+    "task uncertainty",
+    "rate-distortion theory"
   ],
   "access_right": "open",
   "license": "other-closed",
-  "notes": "Technical report, version 1.1.1. Copyright © 2026 Wenhao Dou. All rights reserved. The custom terms are in the LICENSE file."
+  "notes": "Technical report, version 1.2.0. Copyright © 2026 Wenhao Dou. All rights reserved. The custom terms are in the LICENSE file."
 }

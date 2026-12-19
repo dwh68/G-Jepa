@@ -1,33 +1,40 @@
 # Generalized JEPA (G-JEPA)
 
-**[Wenhao Dou](https://github.com/dwh68)** · Technical report · Version 1.1.1 · 16 December 2026
+**[Wenhao Dou](https://github.com/dwh68)** · Technical report · Version 1.2.0 · 19 December 2026
 
-**[Read the full report (PDF)](G-JEPA.pdf)** · [Zenodo DOI 10.5281/zenodo.25297930](https://doi.org/10.5281/zenodo.25297930) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25198542)
+**[Read the full report (PDF)](G-JEPA.pdf)** · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25198542)
 
-A microphone picks up applause while a camera sees only a few hands moving. How well can we predict the camera’s decision from the sound alone? How much of the disagreement comes from the observations, and how much from the predictor?
+A camera and a microphone record the same audience. The microphone picks up applause, but the camera sees only a few moving hands. What should each representation retain when either sensor may have to answer the same question on its own?
 
-**G-JEPA** generalizes the Joint-Embedding Predictive Architecture to predict task decisions across modalities. The predictor can update the representation of the observed context. Its prediction describes the target objects. For each matched object, a shared readout gives one decision from the prediction and one from the target observation. The two decisions can agree even when the embeddings and confidence levels differ.
+**G-JEPA aims to learn a multimodal latent space in which each modality performs as well as its own observations allow and a cross-modal predictor maximizes agreement with the target on the same task.** In the ideal case, the predicted embedding and the target embedding yield the same optimal decision for each object through a shared readout. The embeddings themselves may differ.
 
-## Predictive uncertainty
+## When can both goals be met?
 
-G-JEPA defines one uncertainty measure for a fixed prediction direction and target object. Given the original context observation $X=x$, it is the lowest conditional risk of predicting the target decision $T_y$. For classification with zero–one loss,
+If the lowest achievable task risks differ across modalities, individually optimal decisions must disagree on some objects. Agreement alone can also reward two identical mistakes. G-JEPA limits task information loss and task risk on each branch. Within those limits, it trades disagreement against the extra information the predictor draws from the target during pairing.
 
-$$
-\mathcal U^G_{x\to y}(x)=1-\max_k \Pr(T_y=k\mid X=x).
-$$
+The distinction matters at inference. A paired predictor can use the current target decision. A predictor working from the context alone can reproduce the same decision frequencies without knowing which samples to correct.
 
-The report derives this quantity in Section 5, gives two ways to estimate it in Section 6 and works through examples in Section 7. A predictor can incur additional errors through encoding or decision making. Accuracy against ground truth is evaluated separately.
+In the binary example in [Section 12](G-JEPA.pdf#page=13), the context representation stays unchanged throughout.
 
-## Changes in version 1.1.1
+| Decision rule | Paired task error | Inference task error |
+| --- | ---: | ---: |
+| Reference | 26.0% | 26.0% |
+| Match decision frequencies under a 28.4% inference error limit | 22.0% | 28.4% |
+| Choose the inference rule independently under the same limit | 18.0% | 26.0% |
 
-- Section 2 specifies how predictions correspond to target objects. The downstream task uses the target prediction whether the context representation is updated or left unchanged.
-- Section 3 distinguishes supervision against the same ground truth from agreement between paired decisions.
-- Section 7 separates the contributions of encoding, target prediction and the probability readout to cross-entropy.
+These values follow from the specified probability model. They illustrate how matching can affect inference even when the context update loses no information.
+
+## Changes in version 1.2.0
+
+- **Sections 1–5** define task uncertainty on each branch as the current model’s expected loss against ground truth given that branch’s observation. Section 14 distinguishes this risk from the minimum cost of predicting the target decision studied in version 1.1.1.
+- **Sections 6–9** give conditions that exclude constant decisions, identify the minimum auxiliary information for a prescribed decision law and bound inference risk with and without matching.
+- **Sections 10–13** solve finite decision problems and work through binary and Gaussian examples with risk limits.
+- **Sections 14–16 and Appendices A–E** cover risk estimation, the reduction to classical JEPA, closed forms for special cases and a numerical error bound for finite problems.
 
 ## Citation
 
-Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.1.1) [Technical report]. Zenodo. [DOI 10.5281/zenodo.25297930](https://doi.org/10.5281/zenodo.25297930)
+Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.2.0) [Technical report]. [GitHub release](https://github.com/dwh68/G-Jepa/releases/tag/v1.2.0)
 
-[Previous version 1.1.0](https://doi.org/10.5281/zenodo.25295119) · [Version 1.0.0](https://doi.org/10.5281/zenodo.25198543)
+[Version 1.1.1](https://doi.org/10.5281/zenodo.25297930) · [Version 1.1.0](https://doi.org/10.5281/zenodo.25295119) · [Version 1.0.0](https://doi.org/10.5281/zenodo.25198543)
 
 © 2026 Wenhao Dou. [All rights reserved](LICENSE).
