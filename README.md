@@ -2,7 +2,7 @@
 
 **[Wenhao Dou](https://github.com/dwh68)** · Technical report · Version 1.2.0 · 19 December 2026
 
-**[Read the full report (PDF)](G-JEPA.pdf)** · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25198542)
+**[Read the full report (PDF)](G-JEPA.pdf)** · [Zenodo DOI 10.5281/zenodo.25420055](https://doi.org/10.5281/zenodo.25420055) · [All versions on Zenodo](https://doi.org/10.5281/zenodo.25198542)
 
 A camera and a microphone record the same audience. The microphone picks up applause, but the camera sees only a few moving hands. What should each representation retain when either sensor may have to answer the same question on its own?
 
@@ -33,7 +33,7 @@ These values follow from the specified probability model. They illustrate how ma
 
 ## Citation
 
-Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.2.0) [Technical report]. [GitHub release](https://github.com/dwh68/G-Jepa/releases/tag/v1.2.0)
+Dou, W. (2026). *Generalized JEPA (G-JEPA)* (Version 1.2.0) [Technical report]. Zenodo. [DOI 10.5281/zenodo.25420055](https://doi.org/10.5281/zenodo.25420055)
 
 [Version 1.1.1](https://doi.org/10.5281/zenodo.25297930) · [Version 1.1.0](https://doi.org/10.5281/zenodo.25295119) · [Version 1.0.0](https://doi.org/10.5281/zenodo.25198543)
 
