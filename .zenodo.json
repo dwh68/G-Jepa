@@ -7,12 +7,13 @@
       "name": "Dou, Wenhao"
     }
   ],
-  "description": "<p>Generalized JEPA (G-JEPA) aims to learn a multimodal latent space in which each modality attains the best task performance possible from its own observations and a cross-modal predictor maximizes agreement with the target on the same task. A shared readout maps predicted and directly encoded target embeddings to decisions for the same object. When the two modalities have different minimum task risks, individually optimal decisions must disagree on some objects.</p><p>Version 1.2.0 defines task uncertainty on each branch as the current model’s expected task loss against ground truth conditional on its observation. The learning problem limits task information loss and task risk while balancing paired disagreement against the additional target information used by the predictor. The report derives conditions that exclude constant decisions and bounds single-modality inference risk with and without matching decision distributions. Binary and Gaussian examples show how the choice of inference rule affects task performance.</p>",
+  "description": "<p>Generalized JEPA (G-JEPA) aims to learn a multimodal latent space in which each modality attains the best task performance possible from its own observations and a cross-modal predictor maximizes agreement with the target on the same task. A shared readout maps predicted and directly encoded target embeddings to decisions for the same object. When the two modalities have different minimum task risks, individually optimal decisions must disagree on some objects.</p><p>Version 1.3.0 lets the task state be chosen to suit the downstream use and calls it the task anchor of the two branches. The report gives voxel semantics, an expert’s action and voxel semantics at the next time step as anchors, with the conditions each one needs. When an anchor is replaced by a coarser one, limits on task information loss carry over, while agreement between optimal decisions may not.</p><p>The report defines task uncertainty on each branch as the current model’s expected task loss against ground truth conditional on its observation. The learning problem limits task information loss and task risk while balancing paired disagreement against the additional target information used by the predictor. The report derives conditions that exclude constant decisions and bounds single-modality inference risk with and without matching decision distributions. Binary and Gaussian examples show how the choice of inference rule affects task performance.</p>",
   "keywords": [
     "Joint-Embedding Predictive Architecture",
     "G-JEPA",
     "multimodal representation learning",
     "cross-modal prediction",
+    "task anchor",
     "task sufficiency",
     "conditional task risk",
     "task uncertainty",
@@ -20,5 +21,5 @@
   ],
   "access_right": "open",
   "license": "other-closed",
-  "notes": "Technical report, version 1.2.0. Copyright © 2026 Wenhao Dou. All rights reserved. The custom terms are in the LICENSE file."
+  "notes": "Technical report, version 1.3.0. Copyright © 2026 Wenhao Dou. All rights reserved. The custom terms are in the LICENSE file."
 }
